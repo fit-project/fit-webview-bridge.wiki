@@ -1,1 +1,2 @@
 ## Macos
+### Prepare your environement
