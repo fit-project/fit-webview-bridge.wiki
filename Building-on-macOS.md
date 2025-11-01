@@ -116,7 +116,15 @@ export Python3_EXECUTABLE="$(python -c 'import sys;print(sys.executable)')"
 
 # Clean previous build and configure a fresh one
 rm -rf build
-cmake -S . -B build -G Ninja   -DCMAKE_BUILD_TYPE=Release   -DCMAKE_OSX_ARCHITECTURES=arm64   -DFITWVB_VENDORIZE=OFF   -DQt6_DIR="$Qt6_DIR"   -DPython3_EXECUTABLE="$Python3_EXECUTABLE"
+cmake -S . \
+  -B build \
+  -G Ninja \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DCMAKE_OSX_ARCHITECTURES=arm64 \
+  -DFITWVB_VENDORIZE=OFF \
+  -DQt6_DIR="$Qt6_DIR" \
+  -DPython3_EXECUTABLE="$Python3_EXECUTABLE"
+
 
 # Compile
 cmake --build build --parallel
