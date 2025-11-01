@@ -2,8 +2,8 @@
 
 This guide explains how to publish a new release of **fit-webview-bridge** and how to verify it afterwards with local tests across multiple Python versions.
 
-- **PyPI project**: <https://pypi.org/project/fit-webview-bridge/>
-- **CI workflow (macOS wheels)**: <https://github.com/fit-project/fit-webview-bridge/blob/main/.github/workflows/wheels-macos.yml>
+- [**PyPI project**](https://pypi.org/project/fit-webview-bridge/)
+- [**CI workflow (macOS weels)**](https://github.com/fit-project/fit-webview-bridge/blob/main/.github/workflows/wheels-macos.yml)
 
 ---
 
