@@ -3,8 +3,8 @@
 This guide explains how to build **fit-webview-bridge** on macOS and test it against **three Python versions (3.11, 3.12, 3.13)**.
 
 **Why Qt is installed here:** we need the **Qt SDK only for its C/C++ headers at build time**. At **runtime**, all Qt libraries (and the Python bindings) are provided by the **PySide6** and **Shiboken6** wheels, so the application links against those—not against a local Qt SDK installation.  
-- PySide6: <https://pypi.org/project/PySide6/>
-- Shiboken6: <https://pypi.org/project/shiboken6/>
+- [PySide6](https://pypi.org/project/PySide6/)
+- [Shiboken6](https://doc.qt.io/qtforpython-6/shiboken6/shibokenmodule.html)
 
 We do this to:
 - Verify **ABI compatibility** and catch issues that appear only on a specific Python minor version.
