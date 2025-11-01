@@ -1,4 +1,4 @@
-## macOS Build Guide FIT WebView Bridge
+## macOS Build FIT WebView Bridge Guide 
 
 This guide explains how to build **fit-webview-bridge** on macOS and test it against **three Python versions (3.11, 3.12, 3.13)**.  
 We do this to:
