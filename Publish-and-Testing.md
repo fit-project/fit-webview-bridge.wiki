@@ -23,9 +23,8 @@ Once your changes build and pass locally, **publishing is as simple as creating 
 1. Choose your next version according to **Semantic Versioning** (major.minor.patch) and optional pre-release label.
 2. Create and push the tag. Example for an alpha pre-release:
    ```bash
-   VERSION=0.1.1a5
-   git tag -a "v${VERSION}" -m "Release ${VERSION}"
-   git push origin "v${VERSION}"
+   git tag v0.1.1a5
+   git push origin v0.1.1a5
    ```
 3. On push, the GitHub workflow will start:
    - **Build a wheel** per supported Python version (see workflow file).
